@@ -925,11 +925,11 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: 4ed416f5-bcd3-42ab-9ca3-7a4adfe6207c
+  cloudProjectId: e00e4ad3-ffbf-4e9a-bdf7-2bc28dbc0d3e
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: unity-network-study
-  organizationId: rladbcks0918
+  organizationId: dbalswns2940
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
